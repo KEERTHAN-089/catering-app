@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Catering</string>
+    
+    <!-- Login & Register -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="name">Name</string>
+    <string name="role">Role</string>
+    <string name="customer">Customer</string>
+    <string name="caterer">Caterer</string>
+    <string name="no_account_yet">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="forgot_password">Forgot Password?</string>
+    
+    <!-- Home -->
+    <string name="caterers_list">Available Caterers</string>
+    <string name="veg">Vegetarian</string>
+    <string name="non_veg">Non-Vegetarian</string>
+    <string name="mixed">Mixed</string>
+    <string name="logout">Logout</string>
+    <string name="my_orders">My Orders</string>
+    
+    <!-- Menu -->
+    <string name="menu_items">Menu Items</string>
+    <string name="total_price">Total: $</string>
+    <string name="proceed_to_order">Proceed to Order</string>
+    <string name="item_name">Item Name</string>
+    <string name="item_price">Price</string>
+    <string name="item_type">Type</string>
+    
+    <!-- Order -->
+    <string name="place_order">Place Order</string>
+    <string name="number_of_people">Number of People</string>
+    <string name="num_people">Number of People</string>
+    <string name="event_date">Event Date</string>
+    <string name="select_date">Select Date</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="order_details">Order Details</string>
+    <string name="order_status">Status</string>
+    <string name="order_date">Order Date</string>
+    <string name="event_date_label">Event Date</string>
+    
+    <!-- Caterer Dashboard -->
+    <string name="pending_orders">Pending Orders</string>
+    <string name="accepted_orders">Accepted Orders</string>
+    <string name="rejected_orders">Rejected Orders</string>
+    <string name="accept">Accept</string>
+    <string name="reject">Reject</string>
+    <string name="add_menu_item">Add Menu Item</string>
+    <string name="manage_menu">Manage Menu</string>
+    
+    <!-- General -->
+    <string name="add_item">Add Item</string>
+    <string name="item_price_hint">Price ($)</string>
+    <string name="view_details">View Details</string>
+    
+    <!-- Dialog Order Details -->
+    <string name="orders_empty_items">No items found for this order.</string>
+    <string name="close">Close</string>
+    <string name="label_event_date_na">Event date not specified</string>
+</resources>

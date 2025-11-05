@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "823197337691",
+    "project_id": "cateringapp-bdf0e",
+    "storage_bucket": "cateringapp-bdf0e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:823197337691:android:86844917ff154db7af177e",
+        "android_client_info": {
+          "package_name": "com.example.catring"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPeyEF_J4SMhjy9AI9WgSYUq-a9NZNZJk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
